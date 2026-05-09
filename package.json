@@ -1,0 +1,17 @@
+{
+  "name": "customer-portal-frontend",
+  "version": "1.0.0",
+  "description": "Portal de clientes — frontend Node.js que consume la REST API de Odoo",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "express": "^4.18.2"
+  }
+}
